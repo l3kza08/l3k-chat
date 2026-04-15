@@ -1,0 +1,7 @@
+{
+  "name": "l3k-ably-server",
+  "version": "1.0.0",
+  "dependencies": {
+    "ably": "^1.2.28"
+  }
+}
